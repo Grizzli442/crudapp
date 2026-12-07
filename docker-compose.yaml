@@ -1,7 +1,7 @@
 version: "3.8"
 services:
   web-server:
-    image: albamreddy1/crudback:latest
+    image: albamreddy/crudback:latest
     deploy:
       replicas: 3
     ports:
@@ -9,7 +9,7 @@ services:
     depends_on:
       - db
   db:
-    image: albamreddy1/mysql:latest
+    image: albamreddy/mysql:latest
     deploy:
       replicas: 1
     environment:

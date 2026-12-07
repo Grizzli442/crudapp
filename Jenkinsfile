@@ -3,7 +3,7 @@ pipeline {
   environment {
     APP_NAME = 'app'
     CANARY_APP_NAME = 'app-canary'
-    DOCKER_HUB_USER = 'albamreddy1'
+    DOCKER_HUB_USER = 'albamreddy'
     GIT_REPO = 'https://github.com/Grizzli442/crudapp.git'
     BACKEND_IMAGE_NAME = 'crudback'
     DATABASE_IMAGE_NAME = 'mysql'
